@@ -21,7 +21,7 @@ In Grafana open Dashboards, New, Import, upload `dashboard.json` and pick your P
 If you are running the cluster this dashboard watches, these pair well with it:
 
 - **[Better Stack](https://betterstack.com/?ref=b-kcns)** — uptime monitoring and alerts: an outside alert when Grafana, Prometheus or the workloads behind them stop answering.
-- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run Grafana and Prometheus, or a small k3s cluster; **up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`).
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run Grafana and Prometheus, or a small k3s cluster; **up to 20% off** your first 12+ month plan (new customers, code `ZETQINFOOMAB`).
 - **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
 - More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
 
